@@ -13,14 +13,14 @@ Drugi model dzieli wzorce na kategorie według ich zakresów. Kategoryzacja pole
 
 Uwzględniając powyższe założenia klasyfikacja podstawowych wzorców wygląda następująco:
 
-### Wzorce kreacyjne:
+### Wzorce kreacyjne
 * Budowniczy (obiektowy),
 * Fabryka abstrakcyjna (obiektowy),
 * Metoda wytwórcza (klasowy),
 * Prototyp (obiektowy),
 * Singleton (obiektowy);
 
-### Wzorce strukturalne:
+### Wzorce strukturalne
 * Adapter (klasowy oraz obiektowy),
 * Dekorator (obiektowy),
 * Fasada (obiektowy),
@@ -29,7 +29,7 @@ Uwzględniając powyższe założenia klasyfikacja podstawowych wzorców wygląd
 * Pełnomocnik (obiektowy),
 * Pyłek (obiektowy);
 
-### Wzorce czynnościowe/operacyjne:
+### Wzorce czynnościowe/operacyjne
 * Łańcuch zobowiązań/odpowiedzialności (obiektowy),
 * Polecenie (obiektowy),
 * Interpreter (klasowy),
