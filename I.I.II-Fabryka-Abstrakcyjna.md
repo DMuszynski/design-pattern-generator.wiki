@@ -1,9 +1,12 @@
 ## Fabryka abstrakcyjna
 Fabryka abstrakcyjna jest kreacyjnym wzorcem projektowym, który pozwala tworzyć rodziny spokrewnionych ze sobą obiektów bez określania ich konkretnych klas.
+<p align="center">
+<br> <img src="https://github.com/DMuszynski/design-pattern-generator/blob/main/wiki/kreacyjne/2.Abstract-Fatory-1.png?raw=true" />
+</p>
 
 ### Struktura
 <p align="center">
-<br> <img src="https://github.com/DMuszynski/design-pattern-generator/blob/main/wiki/kreacyjne/1.Builder-2.png?raw=true" />
+<br> <img src="https://github.com/DMuszynski/design-pattern-generator/blob/main/wiki/kreacyjne/2.Abstract-Fatory-2.png?raw=true" />
 </p>
 
 ### Zastosowanie
