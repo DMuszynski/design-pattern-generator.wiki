@@ -11,9 +11,9 @@ Do wzorców kreacyjnych możemy zaliczyć takie wzorce jak:
 ## Budowniczy
 Budowniczy jest kreacyjnym wzorcem projektowym, który daje możliwość tworzenia złożonych obiektów etapami, krok po kroku. Wzorzec ten pozwala produkować różne typy oraz reprezentacje obiektu używając tego samego kodu konstrukcyjnego.
 
-
+<img src="../../blob/main/wiki/kreacyjne/1.Builder-1.png">
 <p align="center">
-    [[http://github.com/DMuszynski/design-pattern-generator/blob/main/wiki/kreacyjne/1.Builder-1.png?raw=true]]
+![](https://github.com/DMuszynski/design-pattern-generator/blob/main/wiki/kreacyjne/1.Builder-1.png?raw=true)
 </p>
 
 ### Zastosowanie
