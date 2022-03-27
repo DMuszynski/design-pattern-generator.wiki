@@ -13,7 +13,7 @@ Budowniczy jest kreacyjnym wzorcem projektowym, który daje możliwość tworzen
 
 
 <p align="center">
-    <img src="wiki/kreacyjne/1.Builder-1.png" width="600" />
+    [[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
 </p>
 
 ### Zastosowanie
