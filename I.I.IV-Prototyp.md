@@ -29,5 +29,6 @@ Zamiast tworzyć instancję podklasy zgodnej z jakąś konfiguracją, klient mo�
 *  Możesz pozbyć się wielokrotnie powtarzanego kodu inicjalizacyjnego na rzecz klonowania prefabrykowanych prototypów.
 *  Dużo wygodniejsze produkowanie złożonych obiektów.
 *  Podejście to stanowi alternatywę do dziedziczenia w przypadku gdy mamy do czynienia z wcześniej zdefiniowanymi konfiguracjami złożonych obiektów.
+
 **Wady:**
 * Klonowanie złożonych obiektów, które mają odniesienia cykliczne, może być trudne.
