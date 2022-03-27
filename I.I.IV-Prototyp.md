@@ -22,3 +22,12 @@ Wzorzec Prototyp pozwala kodowi klienckiemu na pracę ze wszystkimi obiektami ws
 Wzorzec Prototyp pozwala korzystać z zestawu prefabrykowanych obiektów w różnorakich konfiguracjach, stanowiących prototypy.
 
 Zamiast tworzyć instancję podklasy zgodnej z jakąś konfiguracją, klient może po prostu wyszukać i sklonować odpowiedni prototyp.
+
+### Zalety i wady
+**Zalety:**
+* Możesz klonować obiekty bez konieczności sprzęgania ze szczegółami ich konkretnych klas.
+*  Możesz pozbyć się wielokrotnie powtarzanego kodu inicjalizacyjnego na rzecz klonowania prefabrykowanych prototypów.
+*  Dużo wygodniejsze produkowanie złożonych obiektów.
+*  Podejście to stanowi alternatywę do dziedziczenia w przypadku gdy mamy do czynienia z wcześniej zdefiniowanymi konfiguracjami złożonych obiektów.
+**Wady:**
+* Klonowanie złożonych obiektów, które mają odniesienia cykliczne, może być trudne.
