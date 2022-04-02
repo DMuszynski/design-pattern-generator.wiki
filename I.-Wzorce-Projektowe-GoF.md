@@ -40,5 +40,4 @@ Uwzględniając powyższe założenia klasyfikacja podstawowych wzorców wygląd
 * Obserwator (obiektowy),
 * Stan (obiektowy),
 * Strategia (obiektowy),
-* Odwiedzający/Wizytator (ang. visitor) (obiektowy),
-* Zabór Zasobu Jest Inicjalizacją (obiektowy).
+* Odwiedzający/Wizytator (ang. visitor) (obiektowy).
