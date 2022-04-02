@@ -28,3 +28,7 @@ Zmieniając taki algorytm w metodę szablonową możesz także przenieść jego 
 * Dla niektórych klientów przygotowany szkielet algorytmu może stanowić ograniczenie.
 * Może prowadzić do naruszenia Zasady podstawienia Liskov wskutek stłumienia domyślnych implementacji etapów w podklasach.
 * Metody szablonowe zwykle trudniej utrzymywać w miarę jak przybywa etapów.
+
+### Powiązania z innymi wzorcami
+* Metoda wytwórcza to wyspecjalizowana Metoda szablonowa. Może stanowić także jeden z etapów większej Metody szablonowej.
+*  Metoda szablonowa polega na mechanizmie dziedziczenia: pozwala zmieniać części algorytmu rozszerzając je w podklasach. Strategia bazuje na kompozycji: można zmienić część zachowania obiektu poprzez nadanie mu różnych strategii odpowiadających temu zachowaniu. Metoda szablonowa działa na poziomie klasy, więc jest statyczna. Strategia działa na poziomie obiektu, więc pozwala przełączać zachowania w trakcie działania programu.
