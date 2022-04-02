@@ -1,10 +1,13 @@
 # Dekorator
 Dekorator to strukturalny wzorzec projektowy pozwalający dodawać nowe obowiązki obiektom poprzez umieszczanie tych obiektów w specjalnych obiektach opakowujących, które zawierają odpowiednie zachowania.
 
-## Struktura
-
 <p align="center">
-<br> <img src="https://github.com/DMuszynski/design-pattern-generator/blob/main/wiki/kreacyjne/1.Builder-2.png?raw=true" />
+<br> <img src="https://github.com/DMuszynski/design-pattern-generator/blob/main/wiki/strukturalne/2.Decorator-1.png?raw=true" />
+</p>
+
+## Struktura
+<p align="center">
+<br> <img src="https://github.com/DMuszynski/design-pattern-generator/blob/main/wiki/strukturalne/2.Decorator-2.png?raw=true" />
 </p>
 
 ### Zastosowanie
