@@ -5,7 +5,7 @@ Pamiątka to behawioralny wzorzec projektowy pozwalający zapisywać i przywraca
 <br> <img src="https://github.com/DMuszynski/design-pattern-generator/blob/main/wiki/czynnościowe/6.Memento-1.png?raw=true" />
 </p>
 
-## Struktura
+## Struktur
 **Implementacja w oparciu o zagnieżdżone klasy**
 Klasyczna implementacja wzorca polega na zagnieżdżaniu klas, które jest możliwe w wielu popularnych językach programowania (jak C++, C# i Java).
 
@@ -17,7 +17,7 @@ Klasyczna implementacja wzorca polega na zagnieżdżaniu klas, które jest możl
 Istnieje alternatywna implementacja, odpowiednia w przypadku języków programowania które nie wspierają zagnieżdżania klas (mówię o tobie, PHP!).
 
 <p align="center">
-<br> <img src="https://github.com/DMuszynski/design-pattern-generator/blob/main/wiki/czynnościowe/6.Memento-2.png?raw=true" />
+<br> <img src="https://github.com/DMuszynski/design-pattern-generator/blob/main/wiki/czynnościowe/6.Memento-3.png?raw=true" />
 </p>
 
 ### Zastosowanie
