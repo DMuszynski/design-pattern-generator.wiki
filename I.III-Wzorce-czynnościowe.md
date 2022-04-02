@@ -1,7 +1,7 @@
 # Wzorce czynnościowe
 Wzorce czynnościowe dotyczą algorytmów i rozdzielania odpowiedzialności pomiędzy obiektami.
 
-### Wzorce czynnościowe/operacyjne:
+**Do wzorców czynnościowych/operacyjnych możemy zaliczyć takie wzorce jak:**
 * Łańcuch zobowiązań/odpowiedzialności (obiektowy),
 * Polecenie (obiektowy),
 * Interpreter (klasowy),
