@@ -25,6 +25,13 @@ Tworzymy jedną klasę per role.
 </p>
 
 ### Zastosowanie
+Omawiany wzorzec projektowy można wykorzystać w sytuacjach, gdy zdania, zapisane w pewnym interpretowalnym języku, mogą być reprezentowane jako drzewa składniowe oraz istnieje prosta gramatyka opisująca ten język. Jednakże brak doświadczenia programisty może utrudniać rozpoznanie, czy dany przypadek wymaga zastosowania tego wzorca. Według Jamesa Williama Coopera są trzy przypadki, kiedy wzorzec ten jest pomocny:
+
+1. Użytkownik tworzy różnego rodzaju zapytania o różne dane i wzorzec Interpreter pomoże tutaj w przetworzeniu tych zapytań i poleceń.
+2. Program musi dokonać obliczeń na podstawie wyrażeń algebraicznych, zapisów funkcji lub równań. Wówczas wzorzec Interpreter spełni swoje zadanie przetwarzając tekst na modele matematyczne.
+3. Program generujący zmieniające się dane w różnej kolejności i ilości, tzw. generatory raportów. Wzorzec Interpreter pozwoli na dowolną manipulację danymi, aby otrzymać żądany raport.
+
+Do przykładowych zastosowań tego wzorca należy interpretacja rzymskiego systemu liczbowego, interpretacja wyrażeń zapisanych w odwrotnej notacji polskiej oraz sprawdzanie poprawności pewnych reguł. Stosowany jest także w kompilatorach (np. kompilatorze języka Smalltalk).
 
 ### Zalety i wady
 **Zalety:**
@@ -32,3 +39,6 @@ Tworzymy jedną klasę per role.
 
 **Wady:**
 * Jest niepraktyczny jeśli gramatyka składa się z więcej niż kilku produkcji (wzrasta wtedy liczebność klas)
+
+### Podobne wzorce
+* Wzorzec Strategia podobnie jak Interpreter wykorzystuje klasę kontekstową. Również tam stosuje się abstrakcyjną metodę, aby przełączać za pomocą kontekstu jej konkretne implementacje. Interpreter stosuje tą zasadę z tą różnicą, że kontekst nie jest aktywny i nie steruje implementacjami, ale jest biernym odbiorcą przechowującym dane (najczęściej w stosie).
