@@ -2,12 +2,12 @@
 Most jest strukturalnym wzorcem projektowym pozwalającym na rozdzielenie dużej klasy lub zestawu spokrewnionych klas na dwie hierarchie — abstrakcję oraz implementację. Nad obiema można wówczas pracować niezależnie.
 
 <p align="center">
-<br> <img src="https://github.com/DMuszynski/design-pattern-generator/blob/main/wiki/kreacyjne/1.Builder-1.png?raw=true" />
+<br> <img src="https://github.com/DMuszynski/design-pattern-generator/blob/main/wiki/strukturalne/5.Most-1.png?raw=true" />
 </p>
 
 ## Struktura
 <p align="center">
-<br> <img src="https://github.com/DMuszynski/design-pattern-generator/blob/main/wiki/kreacyjne/1.Builder-2.png?raw=true" />
+<br> <img src="https://github.com/DMuszynski/design-pattern-generator/blob/main/wiki/strukturalne/5.Most-2.png?raw=true" />
 </p>
 
 ### Zastosowanie
