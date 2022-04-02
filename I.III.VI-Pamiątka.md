@@ -29,6 +29,16 @@ Wzorzec Pamiątka pozwala tworzyć pełne kopie stanu obiektu, wraz z jego danym
 
 Pamiątka czyni obiekt odpowiedzialnym za tworzenie migawek swojego stanu. Żaden inny obiekt nie ma prawa odczytać migawki, co zabezpiecza stan pierwotnego obiektu.
 
+### Zalety i wady
+**Zalety:**
+* Można tworzyć migawki stanu obiektów bez naruszania ich hermetyzacji.
+* Można uprościć kod źródła, pozwalając zarządcy śledzić historię stanu źródła.
+
+**Wady:**
+* Aplikacja może wymagać dużej ilości pamięci RAM jeśli klienci zbyt często będą tworzyć pamiątki.
+* Zarządcy powinni śledzić cykl życia źródła, aby być w stanie kasować zbędne pamiątki.
+* Większość dynamicznych języków programowania, jak PHP, Python i JavaScript nie daje gwarancji niezmienialności stanu pamiątki.
+
 ### Powiązania z innymi wzorcami
 * Można stosować Polecenie i Pamiątkę jednocześnie — implementując funkcjonalność “cofnij”. W takim przypadku, polecenia są odpowiedzialne za wykonywanie różnych działań na obiekcie docelowym, zaś pamiątki służą zapamiętaniu stanu obiektu tuż przed wykonaniem polecenia.
 * Można zastosować Pamiątkę wraz z Iteratorem by zapisać bieżący stan iteracji, co pozwoli w razie potrzeby do niego powrócić.
