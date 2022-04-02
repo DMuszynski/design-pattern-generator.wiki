@@ -7,7 +7,7 @@ Mediator to behawioralny wzorzec projektowy pozwalający zredukować chaos zale�
 
 ## Struktura
 <p align="center">
-<br> <img src="https://github.com/DMuszynski/design-pattern-generator/blob/main/wiki/czynnościowe/1.Mediator-2.png?raw=true" />
+<br> <img src="https://github.com/DMuszynski/design-pattern-generator/blob/main/wiki/czynnościowe/5.Mediator-2.png?raw=true" />
 </p>
 
 ### Zastosowanie
