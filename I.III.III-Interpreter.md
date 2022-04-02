@@ -21,7 +21,7 @@ Tworzymy jedną klasę per role.
 
 ## Struktura
 <p align="center">
-<br> <img src="https://github.com/DMuszynski/design-pattern-generator/blob/main/wiki/kreacyjne/1.Builder-2.png?raw=true" />
+<br> <img src="https://github.com/DMuszynski/design-pattern-generator/blob/main/wiki/kreacyjne/3.Interpreter-2.png?raw=true" />
 </p>
 
 ### Zastosowanie
